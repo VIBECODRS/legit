@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "astra",
+  "version": "${version}",
+  "name": "ASTRA Client",
+  "description": "A test-environment client-side utility with a ClickGUI and rotation recorder.",
+  "authors": ["ASTRA"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.astra.client.AstraClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
