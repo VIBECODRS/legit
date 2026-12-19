@@ -42,11 +42,11 @@ public final class AstraClient implements ClientModInitializer {
             // This fallback helps when a launcher does not dispatch registered
             // keybindings correctly to the mod.
             boolean rightShiftDown = InputUtil.isKeyPressed(
-                    client.getWindow().getHandle(), GLFW.GLFW_KEY_RIGHT_SHIFT);
+                    client.getWindow(), GLFW.GLFW_KEY_RIGHT_SHIFT);
             boolean f8Down = InputUtil.isKeyPressed(
-                    client.getWindow().getHandle(), GLFW.GLFW_KEY_F8);
+                    client.getWindow(), GLFW.GLFW_KEY_F8);
             boolean oDown = InputUtil.isKeyPressed(
-                    client.getWindow().getHandle(), GLFW.GLFW_KEY_O);
+                    client.getWindow(), GLFW.GLFW_KEY_O);
 
             boolean menuPressed = menuKey.wasPressed()
                     || (rightShiftDown && !rightShiftWasDown)
