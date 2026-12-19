@@ -32,7 +32,11 @@ public final class AstraScreen extends Screen {
         int left = (width - PANEL_W) / 2;
         int top = (height - PANEL_H) / 2;
         context.fill(left, top, left + PANEL_W, top + PANEL_H, 0xEE101014);
-        context.drawBorder(left, top, PANEL_W, PANEL_H, 0xFF777777);
+        // Draw the panel outline with four thin fills; DrawContext has no drawBorder method.
+        context.fill(left, top, left + PANEL_W, top + 1, 0xFF777777);
+        context.fill(left, top + PANEL_H - 1, left + PANEL_W, top + PANEL_H, 0xFF777777);
+        context.fill(left, top, left + 1, top + PANEL_H, 0xFF777777);
+        context.fill(left + PANEL_W - 1, top, left + PANEL_W, top + PANEL_H, 0xFF777777);
         context.drawText(textRenderer, "ASTRA  |  TEST TOOLS", left + 12, top + 13, 0xFFFFFFFF, false);
         context.drawText(textRenderer, "O: start/stop local rotation recording", left + 12, top + 76, 0xFFBDBDBD, false);
         super.render(context, mouseX, mouseY, delta);
